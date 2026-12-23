@@ -72,7 +72,7 @@ def bullets(text: str) -> list[str]:
 
 # Production fields stay private: credits, run history, tool routing, client colour mappings.
 PRIVATE = re.compile(r"^(generation_notes|works_produced|inspired_by|maker|maker route|kill condition|"
-                     r"tuning_rule|format|colour roles \(example-company.*|\d.*)$", re.I)
+                     r"tuning_rule|format|colour roles \((?!source).*|\d.*)$", re.I)
 # Chinese terms on an English page carry their English (Phoebe's standing rule).
 GLOSS = {"仙气": "仙气 (xianqi, otherworldly air)", "意境": "意境 (yijing, poetic mood)",
          "古诗词": "古诗词 (classical Chinese poems)", "一、二、三": "一、二、三 (Chinese numerals)"}
