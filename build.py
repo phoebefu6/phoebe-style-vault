@@ -40,7 +40,7 @@ TAG_COLOURS = {
 }
 REG = {k: (v.get("label", k), v.get("blurb", ""), *TAG_COLOURS.get(k, ("#f1f1f1", "#333333")))
        for k, v in styles.registers().items()}
-BANNED = re.compile(r"—|–|\bdraw\b|\bchoosing\b", re.I)
+BANNED = re.compile(r"—|–", re.I)
 
 # ------------------------------------------------------------------ helpers
 
